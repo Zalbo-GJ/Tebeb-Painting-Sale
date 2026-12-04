@@ -43,7 +43,7 @@ flowchart LR
 <details>
 <summary><b>🚀 Quick start</b></summary>
 
-Set `spring.data.mongodb.uri` in each service's `src/main/resources/application.properties`, then start each one:
+Export `MONGODB_URI` (your MongoDB connection string), then start each service:
 
 ```bash
 cd backend/painting_ms
